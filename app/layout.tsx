@@ -32,18 +32,19 @@ export default function RootLayout({
   return (
     <html lang="ja">
       <head>
+      {/* GA4（測定IDは BVS：最後はSです） */}
       <Script
-  src="https://www.googletagmanager.com/gtag/js?id=G-NQ7FDQ3BVS"
-  strategy="afterInteractive"
-/>
-<Script id="ga4" strategy="afterInteractive">
-  {`
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NQ7FDQ3BVS');
-  `}
-</Script>
+          src="https://www.googletagmanager.com/gtag/js?id=G-NQ7FDQ3BVS"
+          strategy="afterInteractive"
+        />
+        <Script id="ga4" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-NQ7FDQ3BVS');
+          `}
+        </Script>
       </head>
       <body className={`${kaiFont.className} font-kai text-gray-800`}>
         {children}

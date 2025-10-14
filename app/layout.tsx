@@ -34,7 +34,7 @@ export default function RootLayout({
       <head>
       {/* GA4（測定IDは BVS：最後はSです） */}
       <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-NQ7FDQ3BVS"
+          src="https://www.googletagmanager.com/gtag/js?id=G-NQ7FDQ3BV5"
           strategy="afterInteractive"
         />
         <Script id="ga4" strategy="afterInteractive">
@@ -42,7 +42,7 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-NQ7FDQ3BVS');
+            gtag('config', 'G-NQ7FDQ3BV5');
           `}
         </Script>
       </head>
